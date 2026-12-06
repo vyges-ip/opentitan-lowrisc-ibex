@@ -14,7 +14,7 @@
     "digital"
   ],
   "created": "2026-04-19T06:12:20Z",
-  "updated": "2026-12-06T22:09:23Z",
+  "updated": "2026-12-06T22:33:39Z",
   "source": {
     "type": "git",
     "url": "https://github.com/lowRISC/opentitan",
@@ -317,7 +317,8 @@
         "rtl/ibex_pmp.sv",
         "rtl/ibex_wb_stage.sv",
         "rtl/ibex_dummy_instr.sv",
-        "rtl/ibex_core.sv"
+        "rtl/ibex_core.sv",
+        "rtl/dv_fcov_macros.svh"
       ],
       "depends": [
         "lowrisc:prim:assert",
@@ -326,6 +327,9 @@
         "lowrisc:prim:mubi",
         "lowrisc:ibex:ibex_pkg",
         "lowrisc:ibex:ibex_icache"
+      ],
+      "incdirs": [
+        "rtl"
       ]
     },
     "lowrisc:ibex:ibex_icache": {
