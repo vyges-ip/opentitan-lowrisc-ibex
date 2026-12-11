@@ -317,8 +317,7 @@
         "rtl/ibex_pmp.sv",
         "rtl/ibex_wb_stage.sv",
         "rtl/ibex_dummy_instr.sv",
-        "rtl/ibex_core.sv",
-        "rtl/dv_fcov_macros.svh"
+        "rtl/ibex_core.sv"
       ],
       "depends": [
         "lowrisc:prim:assert",
@@ -327,9 +326,6 @@
         "lowrisc:prim:mubi",
         "lowrisc:ibex:ibex_pkg",
         "lowrisc:ibex:ibex_icache"
-      ],
-      "incdirs": [
-        "rtl"
       ]
     },
     "lowrisc:ibex:ibex_icache": {
